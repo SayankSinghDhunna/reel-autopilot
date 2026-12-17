@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in the run, the check, a build, a render or posting didn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran and what you expected.
+      placeholder: "reelauto make inbox/2026-12-17-x.json  ->  ..."
+    validations: { required: true }
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `reelauto doctor`
+      render: text
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: Error output
+      description: The last lines of the terminal, or reels/<id>/check.json / renders/render.log. Remove anything you'd rather not share. Never paste your .env.
+      render: text
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Posting mode
+      options: [queue, approve, autopost]
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: [macOS (Apple silicon), macOS (Intel), Linux, Windows (WSL), Other]
+    validations: { required: true }

@@ -1,0 +1,22 @@
+{
+  "title": "14 seats, 412 cups",
+  "kind": "news",
+  "look": "navy",
+  "hook": "14 seats. 412 cups. One Saturday.",
+  "script": "A 14-seat cafe served 412 cups in a single Saturday. Counter Notes asked how. They made three changes this month: pre-batched cold brew, a one-page menu, and a shelf by the door for mobile orders. The average wait dropped to 4 minutes.",
+  "beats": [
+    { "type": "number", "at": "Counter", "value": 412, "label": "cups on one Saturday, from 14 seats" },
+    { "type": "list", "at": "three", "items": ["Pre-batched cold brew", "A one-page menu", "A mobile-order shelf"] },
+    { "type": "number", "at": "average", "value": 4, "suffix": " min", "label": "average wait for a drink" }
+  ],
+  "facts": [
+    { "claim": "14 seats, 412 cups on Saturday", "quote": "Little Ember is a 14-seat cafe, and last Saturday it served 412 cups", "source": 0 },
+    { "claim": "Three changes", "quote": "The owners credit three changes made this month: pre-batched cold brew, a one-page menu, and a shelf by the door for mobile orders.", "source": 0 },
+    { "claim": "Wait dropped to 4 minutes", "quote": "The average wait for a drink dropped to 4 minutes", "source": 0 }
+  ],
+  "sources": [
+    { "publisher": "Counter Notes (sample)", "title": "How a 14-seat cafe served 412 cups on one Saturday", "url": "https://example.com/counter-notes/saturday-rush", "date": "2026-12-16", "fixture": true, "snapshot": "../sources/counter-notes-saturday.txt" }
+  ],
+  "people": [],
+  "caption": "Send this to the person who runs your Saturdays.\n\nA 14-seat cafe served 412 cups in one day. Three changes: pre-batched cold brew, a one-page menu, and a shelf by the door for mobile orders.\n\nThe average wait dropped to 4 minutes.\n\nSource: Counter Notes (sample)."
+}

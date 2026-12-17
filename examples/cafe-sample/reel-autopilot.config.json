@@ -1,0 +1,27 @@
+{
+  "$comment": "A made-up sample page used to make the README's sample reels. Its sources are local files, so freshness is off (max_age_days 0).",
+  "page": {
+    "name": "Corner Cafe Brief (sample)",
+    "niche": "Practical news for people who run small independent cafes: prices, equipment, menus, what busy cafes do differently.",
+    "audience": "Owners, managers and head baristas of independent cafes.",
+    "language": "en"
+  },
+  "news": {
+    "topics": ["coffee and milk prices", "cafe equipment", "how busy cafes run service"],
+    "sources": [{ "name": "Your trade press", "url": "https://example.com" }],
+    "search_hints": ["cafe", "barista", "wholesale"],
+    "max_age_days": 0,
+    "reels_per_run": 3
+  },
+  "voice": {
+    "tone": "Plain, concrete and calm, like a friend who runs a cafe. Lead with the number.",
+    "tts_voice": "am_michael",
+    "tts_speed": 1.05,
+    "length_seconds": [12, 25],
+    "caption_cta": "Save this for later.",
+    "hashtags": ["#cafeowner", "#coffeeshop", "#barista"],
+    "max_hashtags": 3
+  },
+  "look": { "style": "paper", "kicker": "SAMPLE", "brand": "CORNER CAFE BRIEF", "end_card": "One cafe story a day" },
+  "posting": { "mode": "queue", "timezone": "local", "times": ["08:00", "17:30"] }
+}

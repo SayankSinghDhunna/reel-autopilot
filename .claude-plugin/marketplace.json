@@ -1,0 +1,16 @@
+{
+  "name": "reel-autopilot",
+  "owner": { "name": "Sayank Singh Dhunna", "url": "https://github.com/SayankSinghDhunna" },
+  "metadata": { "description": "Marketplace hosting the Reel Autopilot plugin." },
+  "plugins": [
+    {
+      "name": "reel-autopilot",
+      "description": "A faceless page that runs itself: news in, sourced and captioned 9:16 reels out, queued for review. Auto-post is opt-in. Runs on your Claude subscription.",
+      "version": "0.1.0",
+      "author": { "name": "Sayank Singh Dhunna", "url": "https://github.com/SayankSinghDhunna" },
+      "source": "./",
+      "category": "media",
+      "homepage": "https://github.com/SayankSinghDhunna/reel-autopilot"
+    }
+  ]
+}

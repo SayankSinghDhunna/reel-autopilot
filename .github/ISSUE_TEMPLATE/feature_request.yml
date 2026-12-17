@@ -1,0 +1,15 @@
+name: Feature, look or format
+description: A new look, reel format, safety rule, source type or platform you'd like
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like
+      description: If it's a look or format, link an example reel and say what makes it work.
+    validations: { required: true }
+  - type: textarea
+    id: page
+    attributes:
+      label: What's your page about
+      description: The niche and where the reels go.

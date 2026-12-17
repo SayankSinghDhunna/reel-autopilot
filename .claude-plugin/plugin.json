@@ -1,0 +1,10 @@
+{
+  "name": "reel-autopilot",
+  "description": "A faceless page that runs itself: finds today's news on your topic, writes a script where every fact is quoted from a cited source, renders a captioned 9:16 reel in code, and queues it. Auto-post is opt-in. Runs on your Claude subscription.",
+  "version": "0.1.0",
+  "author": { "name": "Sayank Singh Dhunna", "url": "https://github.com/SayankSinghDhunna" },
+  "homepage": "https://github.com/SayankSinghDhunna/reel-autopilot",
+  "repository": "https://github.com/SayankSinghDhunna/reel-autopilot",
+  "license": "MIT",
+  "keywords": ["reels", "shorts", "faceless", "instagram", "video", "automation", "news", "fact-check", "hyperframes"]
+}

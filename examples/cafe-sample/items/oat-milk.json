@@ -1,0 +1,22 @@
+{
+  "title": "Oat milk got 18% cheaper",
+  "kind": "news",
+  "look": "paper",
+  "hook": "Oat milk just got 18% cheaper",
+  "script": "Oat milk just got 18% cheaper for cafes. A barista carton fell from $2.20 to $1.80 in one quarter. The reason is supply: two new oat mills opened this autumn. Most cafes still charge a 50 cent surcharge, so the saving goes straight to your margin on every oat latte.",
+  "beats": [
+    { "type": "number", "at": "carton", "value": 18, "suffix": "%", "label": "lower wholesale price in one quarter" },
+    { "type": "note", "at": "reason", "text": "Two new oat mills opened this autumn" },
+    { "type": "stamp", "at": "margin", "text": "Margin up" }
+  ],
+  "facts": [
+    { "claim": "Barista carton price fell from $2.20 to $1.80, 18% in one quarter", "quote": "The average price of a one-litre barista carton fell from $2.20 to $1.80 between September and December, a drop of 18% in one quarter.", "source": 0 },
+    { "claim": "Two new oat mills opened", "quote": "two new oat mills opened this autumn, and both sell to cafe distributors.", "source": 0 },
+    { "claim": "Cafes charge a 50 cent surcharge", "quote": "Most cafes still charge a 50 cent surcharge for oat milk", "source": 0 }
+  ],
+  "sources": [
+    { "publisher": "Brewline Weekly (sample)", "title": "Oat milk wholesale prices fall as two new mills open", "url": "https://example.com/brewline/oat-milk-prices", "date": "2026-12-15", "fixture": true, "snapshot": "../sources/brewline-oat-milk.txt" }
+  ],
+  "people": [],
+  "caption": "Save this for your next supplier call.\n\nA one-litre barista carton of oat milk fell from $2.20 to $1.80 this quarter, 18% cheaper. Two new oat mills opened this autumn.\n\nIf you still charge a 50 cent surcharge, every oat latte now earns you more.\n\nSource: Brewline Weekly (sample)."
+}

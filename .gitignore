@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+# your workspace lives in ~/reel-autopilot, but just in case one is made here:
+queue/
+posted/
+reels/
+inbox/
+*.mp4
+*.mov
+*.log
+!docs/media/**/*.mp4

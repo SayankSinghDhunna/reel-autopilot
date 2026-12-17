@@ -1,0 +1,62 @@
+{
+  "$comment": "Reel Autopilot settings. Every key is explained in the README (section: Settings). Change anything; `reelauto doctor` checks this file.",
+
+  "page": {
+    "name": "My Page",
+    "niche": "What the page is about, in one line. Example: practical news for people who run small coffee shops.",
+    "audience": "Who watches. Example: owners and baristas of independent cafes.",
+    "language": "en"
+  },
+
+  "news": {
+    "topics": ["the main topic", "a second topic"],
+    "sources": [
+      { "name": "An industry site you trust", "url": "https://example.com/news" }
+    ],
+    "search_hints": ["extra words to add to web searches"],
+    "max_age_days": 3,
+    "prefer_primary_sources": true,
+    "reels_per_run": 2
+  },
+
+  "voice": {
+    "tone": "Plain, concrete and calm. Lead with the most surprising fact. No hype words.",
+    "hook_rule": "The first 2 seconds state a concrete fact with a number or a known name. Never a lesson or a question.",
+    "tts_voice": "am_michael",
+    "tts_speed": 1.05,
+    "length_seconds": [15, 30],
+    "caption_cta": "Save this for later.",
+    "hashtags": ["#example", "#news"],
+    "max_hashtags": 5
+  },
+
+  "look": {
+    "style": "paper",
+    "kicker": "DAILY NEWS",
+    "brand": "MY PAGE",
+    "colors": { "accent": "#D64541", "highlight": "#E7B27A" },
+    "end_card": "Follow for one a day"
+  },
+
+  "posting": {
+    "mode": "queue",
+    "timezone": "local",
+    "times": ["10:00", "18:00"],
+    "min_lead_hours": 2,
+    "platforms": ["instagram"]
+  },
+
+  "rules": {
+    "blocked_topics": ["election", "elections", "vote", "voting", "parliament", "congress", "senate", "minister", "president", "prime minister", "political", "politics", "party leader", "religion", "religious", "war", "protest"],
+    "review_words": ["fraud", "scam", "lied", "lies", "stole", "stolen", "criminal", "illegal", "arrested", "cheated", "lawsuit", "sued", "accused", "allegedly"],
+    "allow_people": "public figures only, named in the item's people list with their public role",
+    "require_numbers_in_quotes": true,
+    "no_em_dashes": true
+  },
+
+  "engine": {
+    "default": "claude",
+    "api_model": "claude-opus-5-5",
+    "api_effort": "high"
+  }
+}

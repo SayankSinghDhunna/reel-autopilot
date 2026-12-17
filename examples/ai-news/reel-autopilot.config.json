@@ -1,0 +1,45 @@
+{
+  "$comment": "The settings behind a real faceless AI-news page, made generic. Copy with: reelauto init --example ai-news",
+  "page": {
+    "name": "AI news for founders",
+    "niche": "AI news that changes what a founder or small team does this week: launches, price changes, open-source tools, funding, big company moves.",
+    "audience": "Founders and operators of small companies who use AI tools but don't follow AI news all day.",
+    "language": "en"
+  },
+  "news": {
+    "topics": ["new AI model and product launches", "AI pricing changes", "open-source AI tools trending on GitHub", "AI funding rounds and acquisitions", "AI agents and automation"],
+    "sources": [
+      { "name": "Company blogs and changelogs (primary)", "url": "https://www.anthropic.com/news" },
+      { "name": "GitHub trending", "url": "https://github.com/trending?since=daily" },
+      { "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/" },
+      { "name": "Hacker News", "url": "https://news.ycombinator.com" }
+    ],
+    "search_hints": ["launch", "pricing", "open source", "raises"],
+    "max_age_days": 2,
+    "prefer_primary_sources": true,
+    "reels_per_run": 3
+  },
+  "voice": {
+    "tone": "Fast and concrete, like a sharp friend who reads everything. The surprising fact first, then what it means for a small team. No hype words (game-changer, revolutionary, insane).",
+    "hook_rule": "The first 2 seconds are a surprising concrete fact with a number or a name founders know (a company, a model, a well-known founder). Never a lesson, a question or advice.",
+    "tts_voice": "am_michael",
+    "tts_speed": 1.05,
+    "length_seconds": [20, 35],
+    "caption_cta": "Send this to a founder friend.",
+    "hashtags": ["#ai", "#founders", "#startups", "#aitools", "#buildinpublic"],
+    "max_hashtags": 5
+  },
+  "look": {
+    "style": "paper",
+    "kicker": "AI NEWS",
+    "brand": "AI NEWS DAILY",
+    "colors": { "accent": "#D64541", "highlight": "#E9B949" },
+    "end_card": "One AI story a day, sourced"
+  },
+  "posting": {
+    "mode": "queue",
+    "timezone": "Asia/Kolkata",
+    "times": ["11:00", "16:00", "20:00"],
+    "min_lead_hours": 3
+  }
+}
