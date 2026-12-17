@@ -16,8 +16,8 @@ export const norm = (s) => String(s || "")
 // "1,200" -> "1200", "18%" -> "18", "2.5x" -> "2.5". Years and every other figure count.
 export function numbers(text) {
   const out = new Set();
-  const t = String(text || "").replace(/#\w+/g, " ");
-  for (const m of t.matchAll(/(?<![\w.])\d[\d,]*(?:\.\d+)?/g)) out.add(m[0].replace(/,(?=\d{3}\b)/g, "").replace(/\.0+$/, ""));
+  const t = String(text || "").replace(/#[\p{L}_][\p{L}\p{N}_]*/gu, " "); // hashtags, not "#1"
+  for (const m of t.matchAll(/(?<![\w.])(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?/g)) out.add(m[0].replace(/,/g, "").replace(/\.0+$/, ""));
   return [...out];
 }
 

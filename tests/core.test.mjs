@@ -23,6 +23,7 @@ const dir = path.join(SAMPLE, "items");
 test("numbers: commas, decimals, percents, hashtags ignored", () => {
   assert.deepEqual(numbers("from $2.20 to $1.80, a drop of 18% and 1,200 cups #top10").sort(), ["1.80", "1200", "18", "2.20"].sort());
   assert.deepEqual(numbers("Vela 2 costs $6,900"), ["2", "6900"]);
+  assert.deepEqual(numbers("Duplex 1, the #1 model, 2,000 voices, #ai"), ["1", "2000"]);
 });
 
 test("norm: curly quotes and dashes match straight ones", () => {
